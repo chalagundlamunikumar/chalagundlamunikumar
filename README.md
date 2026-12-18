@@ -292,13 +292,16 @@ An intelligent assistant designed to analyze system logs, retrieve relevant cont
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
-<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+## 📈 CONTRIBUTION ACTIVITY
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=chalagundlamunikumar&theme=github-compact"
+    alt="Muni Kumar's GitHub Activity Graph"
+    width="100%"
+  />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chalagundlamunikumar&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-
-</div>
 
 ---
 
