@@ -305,15 +305,17 @@ An intelligent assistant designed to analyze system logs, retrieve relevant cont
 
 ---
 
-<!-- ================= SNAKE ================= -->
 
-<h2 align="center">🐍 CONTRIBUTION SNAKE ANIMATION</h2>
+<h2 align="center">🚀 AI & ML DEVELOPER</h2>
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/chalagundlamunikumar/chalagundlamunikumar/output/ai-ml-animation.svg"
+    width="100%"
+    alt="AI and Machine Learning Animation"
+  />
+</p>
 
-<img src="https://raw.githubusercontent.com/chalagundlamunikumar/chalagundlamunikumar/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
 
 ---
 
